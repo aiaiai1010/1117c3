@@ -200,7 +200,7 @@
       LOG_START_TS = Date.now();          // ★ 姿勢アプリの「ログ開始」と同じタイミングで押す
       btnStart.disabled = true;
       btnStop.disabled = false;
-      logTimerId = setInterval(pushLog, 1000); // ★ 姿勢アプリと同じ 1秒間隔
+      logTimerId = setInterval(pushLog, 33); // ★ 姿勢アプリと同じ 1秒間隔
       logStatus.textContent = `ログ件数: ${logData.length}（記録中）`;
     });
 
@@ -286,3 +286,4 @@
   </script>
 </body>
 </html>
+
